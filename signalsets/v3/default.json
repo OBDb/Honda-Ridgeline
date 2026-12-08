@@ -122,7 +122,7 @@
   ]},
 { "hdr": "DA1E", "rax": "1E", "cmd": {"22": "3083"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2027 },
   "signals": [
-    {"id": "RIDGELINE_ATF_T_DA1E", "path": "Transmission", "fmt": {"bix": 112, "len": 8, "max": 200, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature"}
+    {"id": "RIDGELINE_ATF_T_DA1E", "path": "Transmission", "fmt": {"bix": 112, "len": 8, "max": 200, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "DA1E", "rax": "1E", "cmd": {"22": "3086"}, "freq": 0.25, "dbgfilter": { "to": 2020, "from": 2027 },
   "signals": [
