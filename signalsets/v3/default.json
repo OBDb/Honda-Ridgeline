@@ -179,7 +179,7 @@
   "signals": [
     {"id": "RIDGELINE_ODO_V3", "path": "Trips", "fmt": {"bix": 48, "len": 24, "max": 200000, "unit": "miles" }, "name": "Odometer, variation 3"}
   ]},
-{ "hdr": "DA60", "rax": "60", "fcm1": true, "cmd": {"22": "7028"}, "freq": 5, "filter": { "to": 2018, "from": 2020 }, "dbgfilter": { "to": 2018, "years": [2020], "from": 2027 },
+{ "hdr": "DA60", "rax": "60", "fcm1": true, "cmd": {"22": "7028"}, "freq": 5, "filter": { "to": 2018, "from": 2020 }, "dbgfilter": { "to": 2020, "from": 2027 },
   "signals": [
     {"id": "RIDGELINE_AAT", "path": "Climate", "fmt": {"bix": 132, "len": 12, "max": 2047, "min": -40, "sign": true, "nullmax": 141, "unit": "fahrenheit" }, "name": "Outside air temperature"}
   ]},
